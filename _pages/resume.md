@@ -16,6 +16,23 @@ toc_levels: 2
 #  creditlink: http://wegraphics.net/downloads/free-ultimate-blurred-background-pack/
 ---
 
+<div class="resume-actions" markdown="0">
+  <a class="btn btn--primary" href="{{ '/assets/files/resume.pdf' | relative_url }}" download="Gerardo-Santovena-Resume.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download PDF</a>
+  <button type="button" class="btn btn--inverse" onclick="window.print()"><i class="fas fa-print" aria-hidden="true"></i> Print</button>
+</div>
+
+<header class="resume-print-header" markdown="0">
+  <h1>{{ site.author.name }}</h1>
+  <p class="resume-print-header__title">DevOps &amp; Site Reliability Engineer</p>
+  <p class="resume-print-header__contact">
+    {{ site.author.location }} ·
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> ·
+    <a href="{{ site.url }}">{{ site.url | remove: 'https://' }}</a> ·
+    <a href="https://github.com/gsantovena">github.com/gsantovena</a> ·
+    <a href="https://www.credly.com/users/gerardo-santovena/badges">Credly</a>
+  </p>
+</header>
+
 ## Professional Summary
 
 DevOps and Site Reliability Engineer with 20+ years of experience designing, automating, and operating
