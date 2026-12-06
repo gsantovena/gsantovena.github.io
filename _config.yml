@@ -187,6 +187,7 @@ exclude:
   - package.json
   - package-lock.json
   - Rakefile
+  - CLAUDE.md
   - scripts
   - README
   - tmp
