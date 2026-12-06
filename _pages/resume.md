@@ -178,33 +178,20 @@ inside a disciplined engineering process rather than a replacement for one.
 
 ## Technologies
 
-* Linux
-    * Debian, Ubuntu, Redhat, CoreOS, CentOS
-* Windows Server
-* Amazon Web Services
-    * EC2, EC2 Container Service, Elastic Beanstalk, S3, CloudFront, RDS, ElastiCache, Redshift, VPC, Route53, CodeCommit, CloudWatch, CloudFormation, OpsWorks, EMR, SNS, SES, WorkSpaces, CLI
-* Google Cloud Platform
-* Microsoft Azure
-* Kubernetes
-* Apache Kafka
-* Apache Zookeeper
-* Druid
-* Vagrant
-* Docker
-* Ansible
-* Chef
-* Puppet
-* Terraform
-* AI-Assisted Development
-    * Claude Code, Model Context Protocol (MCP), Spec-Driven Development
-* Programming Languages
-    * Python
-    * Java
-    * Perl
-    * PHP
-    * Tcl
-    * Scala
-    * C#
+* **Operating Systems:** Linux (CentOS, CoreOS, Debian, Red Hat, Ubuntu), Windows Server
+* **Cloud Platforms:** Amazon Web Services (AWS), Google Cloud Platform (GCP), Microsoft Azure
+* **AWS Services:** CloudFormation, CloudFront, CloudWatch, CodeCommit, EC2, ECS, Elastic Beanstalk,
+  ElastiCache, EMR, OpsWorks, RDS, Redshift, Route 53, S3, SES, SNS, VPC, WorkSpaces, AWS CLI
+* **Containers & Orchestration:** Docker, Kubernetes
+* **Infrastructure as Code:** AWS CloudFormation, Terraform
+* **Configuration Management:** Ansible, Chef, Puppet
+* **CI/CD:** GitHub Actions, CI/CD pipeline design and implementation
+* **Observability & Monitoring:** Amazon CloudWatch, Datadog, Elasticsearch & Kibana, New Relic
+* **Databases & Caching:** MySQL, PostgreSQL, Redis, SQL Server
+* **Data & Streaming:** Apache Hadoop (Ambari), Apache Kafka, Apache ZooKeeper
+* **Networking & Load Balancing:** F5 BIG-IP (iRules), HAProxy, LAN/VPN
+* **AI-Assisted Development:** Claude Code, Model Context Protocol (MCP), Spec-Driven Development
+* **Programming Languages:** C#, Go, Java, Perl, PHP, Python, Scala, Tcl
 
 ## Certifications
 

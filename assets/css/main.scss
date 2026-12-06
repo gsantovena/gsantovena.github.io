@@ -188,8 +188,7 @@ html {
       text-decoration: none;
     }
 
-    /* Technologies and certifications: compact multi-column lists */
-    #technologies + ul,
+    /* Certifications: compact multi-column list */
     #certifications ~ ul {
       columns: 3;
       column-gap: 1.5em;
@@ -197,12 +196,6 @@ html {
       li {
         break-inside: avoid;
       }
-    }
-
-    #technologies + ul ul {
-      margin: 0;
-      font-size: 0.9em;
-      color: #333;
     }
   }
 
