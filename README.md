@@ -15,7 +15,7 @@ This site is built with:
 - **Jekyll** - Static site generator
 - **Minimal Mistakes** - Beautiful, responsive theme
 - **GitHub Pages** - Free hosting and deployment
-- **Ruby 3.1** - Programming language
+- **Ruby 3.4** - Programming language
 - **GitHub Actions** - Automated CI/CD pipeline
 
 ## Local Development
@@ -24,8 +24,9 @@ Want to run this site locally or contribute? Here's how:
 
 ### Prerequisites
 
-- Ruby 3.1 or higher
-- Bundler 2.5+
+- Ruby 3.4 or higher
+- Bundler 2.6+
+- Google Chrome or Chromium (only to generate the resume PDF locally)
 - Git
 
 ### Setup
@@ -71,15 +72,15 @@ Your content here...
 ├── _posts/          # Blog posts
 ├── _pages/          # Static pages (About, Resume, etc.)
 ├── _data/           # Site data (navigation, etc.)
-├── _includes/       # Reusable components
 ├── _config.yml      # Site configuration
-├── assets/          # Images, CSS, JS
+├── assets/css/      # Custom styles (incl. resume print/PDF layout)
+├── scripts/         # Build helpers (resume PDF generation)
 └── tags/            # Tag archive page
 ```
 
 ## Deployment
 
-The site automatically deploys to GitHub Pages when changes are pushed to the `main` branch. GitHub Actions handles the build and deployment process.
+The site automatically deploys to GitHub Pages when changes are pushed to the `main` branch. GitHub Actions handles the build and deployment process, and also runs a build-only check (including the resume PDF) on every pull request.
 
 ## Features
 
@@ -88,6 +89,7 @@ The site automatically deploys to GitHub Pages when changes are pushed to the `m
 - 📖 Reading time estimates
 - 🔗 Social sharing buttons
 - 📧 RSS/Atom feed
+- 📄 Downloadable and printable resume PDF, generated on every deploy
 - 🎨 Customizable theme (currently using "mint" skin)
 
 ## Contributing
