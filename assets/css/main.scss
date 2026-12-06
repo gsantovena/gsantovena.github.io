@@ -1,0 +1,74 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* ==========================================================================
+   Typography: tone down the theme's 18px/20px responsive base font size
+   ========================================================================== */
+
+html {
+  font-size: 15px;
+
+  @include breakpoint($medium) {
+    font-size: 16px;
+  }
+
+  @include breakpoint($large) {
+    font-size: 16px;
+  }
+
+  @include breakpoint($x-large) {
+    font-size: 17px;
+  }
+}
+
+.page__content {
+  line-height: 1.6;
+
+  h2 {
+    font-size: 1.35em;
+    margin-top: 2em;
+  }
+
+  h3 {
+    font-size: 1.1em;
+    margin-top: 1.75em;
+    margin-bottom: 0.15em;
+  }
+
+  li {
+    margin-bottom: 0.35em;
+  }
+
+  ul ul {
+    margin-top: 0.35em;
+  }
+}
+
+/* ==========================================================================
+   Resume
+   ========================================================================== */
+
+/* Role and dates line under each company heading */
+.job-meta {
+  margin-top: 0;
+  margin-bottom: 0.6em;
+  font-size: 0.9em;
+  color: $muted-text-color;
+
+  strong {
+    color: $text-color;
+  }
+}
+
+/* Notice boxes: the theme shrinks their text to 0.75em, too small for body copy */
+.page__content .notice {
+  font-size: 0.95em !important;
+  line-height: 1.6;
+}
