@@ -107,8 +107,6 @@ reliability, security, or reviewability.
   reporting.
 * Managed vendor relationships, performance reporting, and escalations.
 
-### Web Dev Inc
-
 **Senior Systems Administrator** · 2012 – 2014
 {: .job-meta}
 
@@ -185,7 +183,7 @@ inside a disciplined engineering process rather than a replacement for one.
 * **Containers & Orchestration:** Docker, Kubernetes
 * **Infrastructure as Code:** AWS CloudFormation, Terraform
 * **Configuration Management:** Ansible, Chef, Puppet
-* **CI/CD:** GitHub Actions, CI/CD pipeline design and implementation
+* **CI/CD:** GitHub Actions, Jenkins, CI/CD pipeline design and implementation
 * **Observability & Monitoring:** Amazon CloudWatch, Datadog, Elasticsearch & Kibana, New Relic
 * **Databases & Caching:** MySQL, PostgreSQL, Redis, SQL Server
 * **Data & Streaming:** Apache Hadoop (Ambari), Apache Kafka, Apache ZooKeeper

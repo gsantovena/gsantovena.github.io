@@ -67,6 +67,11 @@ html {
   }
 }
 
+/* A second role at the same company: separate it from the previous role's bullets */
+ul + .job-meta {
+  padding-top: 0.6em;
+}
+
 /* Notice boxes: the theme shrinks their text to 0.75em, too small for body copy */
 .page__content .notice {
   font-size: 0.95em !important;
