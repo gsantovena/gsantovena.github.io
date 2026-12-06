@@ -28,6 +28,7 @@ toc_levels: 2
     {{ site.author.location }} ·
     <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> ·
     <a href="{{ site.url }}">{{ site.url | remove: 'https://' }}</a> ·
+    <a href="https://www.linkedin.com/in/gsantovena">linkedin.com/in/gsantovena</a> ·
     <a href="https://github.com/gsantovena">github.com/gsantovena</a> ·
     <a href="https://www.credly.com/users/gerardo-santovena/badges">Credly</a>
   </p>
