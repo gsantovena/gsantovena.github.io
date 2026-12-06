@@ -24,7 +24,16 @@ bundle exec jekyll serve
 
 # Build the site for production
 bundle exec jekyll build --baseurl ""
+
+# Generate the resume PDF (after a build; needs Chrome/Chromium, CHROME_BIN to override)
+# Writes _site/assets/files/resume.pdf; CI runs this on every deploy
+scripts/build-resume-pdf.sh _site ""
 ```
+
+### Resume PDF
+- The PDF is rendered from `/resume/` using the `@media print` rules in `assets/css/main.scss`
+- `.resume-print-header` (contact block) is shown only in print; `.resume-actions` (Download/Print buttons) only on screen
+- The generated PDF is a build artifact and is not committed
 
 ### Dependency Management
 ```bash

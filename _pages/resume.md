@@ -2,137 +2,196 @@
 layout: single
 title: Resume
 tags: [resume, certifications, work, experience]
-modified: 2015-09-14
+modified: 2026-12-06
 permalink: /resume/
 excerpt: "Work experience, certifications, trainings."
+toc: true
+toc_label: "Overview"
+toc_icon: "book"
+toc_sticky: true
+toc_levels: 2
 #image:
 #  feature: sample-image-3.jpg
 #  credit: WeGraphics
 #  creditlink: http://wegraphics.net/downloads/free-ultimate-blurred-background-pack/
 ---
 
-{% include _toc.html %}
+<div class="resume-actions" markdown="0">
+  <a class="btn btn--primary" href="{{ '/assets/files/resume.pdf' | relative_url }}" download="Gerardo-Santovena-Resume.pdf"><i class="fas fa-file-pdf" aria-hidden="true"></i> Download PDF</a>
+  <button type="button" class="btn btn--inverse" onclick="window.print()"><i class="fas fa-print" aria-hidden="true"></i> Print</button>
+</div>
 
-## Work experience
+<header class="resume-print-header" markdown="0">
+  <h1>{{ site.author.name }}</h1>
+  <p class="resume-print-header__title">DevOps &amp; Site Reliability Engineer</p>
+  <p class="resume-print-header__contact">
+    {{ site.author.location }} ·
+    <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a> ·
+    <a href="{{ site.url }}">{{ site.url | remove: 'https://' }}</a> ·
+    <a href="https://github.com/gsantovena">github.com/gsantovena</a> ·
+    <a href="https://www.credly.com/users/gerardo-santovena/badges">Credly</a>
+  </p>
+</header>
 
-### Northfield IT (2022 - Present)
+## Professional Summary
 
-* DevOps Engineer
+DevOps and Site Reliability Engineer with 20+ years of experience designing, automating, and operating
+production infrastructure across AWS, GCP, Azure, and on-premises environments. Certified Kubernetes
+Administrator and Terraform Associate with deep Linux expertise, a track record of leading SRE and
+network operations teams, and a background as a certified technical trainer. Currently focused on
+AI-assisted software delivery: applying agentic coding tools and structured workflows such as
+Spec-Driven Development to ship infrastructure and application changes faster without trading away
+reliability, security, or reviewability.
 
-    * Collect and document user's requirements and develop logical and physical specifications.
-    * Research, evaluate, and synthesize technical information to design, develop and test computer-based systems.
-    * Develop data, process, and network models to optimize architecture and to evaluate the performance and reliability of designs.
-    * Plan, design, and co-ordinate the development, installation, integration and operation of computer-based systems.
-    * Assess, troubleshoot, document, upgrade, and develop maintenance procedures for operating systems, communications environments and applications software.
-    * Operate automatic or other testing equipment to ensure product quality.
-    * Conduct tests and perform security and quality controls.
-    * Execute and document results of software application tests and information and telecommunication systems tests.
+## Work Experience
 
-### Pythian (2018 - 2022)
+### Northfield IT
 
-* Linux Site Reliability Consultant
+**DevOps Engineer** · 2022 – Present
+{: .job-meta}
 
-    * Design and implementation support for a wide range of technologies:
-        * Linux, GCP, AWS, Azure, K8s, ElasticSearch, Kibana, Redis, HAProxy, DataDog, NewRelic, Windows, Hadoop, Ambari.
-    * Ensure timely resolution of issues reported by clients or automated alerting.
-    * Configuration of systems like Puppet and Ansible and development of scripts to automate tasks and maintain system health.
-    * Systems upgrades with configuration and troubleshooting.
-    * Design and implementacion of CI/CD pipelines.
-    * Handle high-pressure situations with a calm and professional manner
-    * Prioritize between multiple simultaneous issues and projects
+* Partner with stakeholders to gather requirements and translate them into technical specifications,
+  architecture designs, and delivery plans for cloud and on-premises systems.
+* Design, build, and operate automated infrastructure using Infrastructure as Code, containerization,
+  and CI/CD pipelines, reducing manual effort and configuration drift across environments.
+* Model data flows, processes, and network topologies to evaluate the performance, scalability, and
+  reliability of proposed architectures before implementation.
+* Lead the integration, rollout, and lifecycle management of operating systems, networking, and
+  application platforms, including upgrades, troubleshooting, and runbook creation.
+* Embed automated testing, security controls, and quality gates into the delivery pipeline to catch
+  defects and vulnerabilities before they reach production.
+* Introduced AI-assisted engineering practices to the delivery workflow, using agentic coding tools
+  with Spec-Driven Development to accelerate automation, documentation, and dependency/security
+  maintenance while keeping every change peer-reviewed and pipeline-validated.
 
-### Vantage Media II (2015 - 2017)
+### Pythian
 
-* Lead SRE & Network Operations Manager
+**Linux Site Reliability Consultant** · 2018 – 2022
+{: .job-meta}
 
-    * Work closely with developers in supporting new features, services, and releases
-    * Monitor site reliability and performance 
-    * Scale infrastructure to meet demand 
-    * Troubleshoot site down issues 
-    * Continuously monitor/improve the quality of the infrastructures 
-    * Develop automation tools 
-    * Document system design and procedures 
-    * Participate in on-call rotation
+* Delivered SRE consulting to multiple enterprise clients, owning the design, implementation, and
+  operation of production systems across **Linux, Windows, GCP, AWS, Azure, Kubernetes,
+  Elasticsearch/Kibana, Redis, HAProxy, Hadoop/Ambari, Datadog, and New Relic**.
+* Resolved client-reported and alert-driven incidents within contractual SLAs, performing root cause
+  analysis and implementing permanent fixes to prevent recurrence.
+* Automated configuration management with **Puppet** and **Ansible**, and developed scripts and
+  tooling to enforce system health and eliminate repetitive operational work (toil).
+* Designed and implemented CI/CD pipelines to standardize builds and deployments for client teams.
+* Planned and executed zero/low-downtime platform upgrades, migrations, and configuration changes.
+* Managed competing priorities across concurrent clients and projects, staying composed and
+  methodical during high-severity production incidents.
 
-### Web Dev Inc (2015)
+### Vantage Media
 
-* Network Operations Manager
+**Lead SRE & Network Operations Manager** · 2015 – 2017
+{: .job-meta}
 
-    * Drive Incident management, monitoring, tracking, ensuring service level and process compliance.
-    * Drive promotion of proactive mindset, SLA compliance, and meaningful metrics reporting.
-    * Manage vendor relationships, reporting, and escalations 
+* Led the SRE and network operations function, balancing hands-on engineering with team leadership
+  and on-call ownership.
+* Partnered with development teams to ship new features, services, and releases with production
+  readiness built in from the start.
+* Owned site reliability and performance: defined monitoring, scaled infrastructure to meet traffic
+  demand, and led response to site-down incidents.
+* Built internal automation tools that reduced manual operations and improved deployment consistency.
+* Drove continuous improvement of infrastructure quality and documented system designs and
+  operational procedures.
 
-### Web Dev Inc (2012 - 2014)
+### Web Dev Inc
 
-* Senior Systems Administrator
+**Network Operations Manager** · 2015
+{: .job-meta}
 
+* Directed incident management, monitoring, and tracking, ensuring service-level and process
+  compliance.
+* Built a proactive operations culture centered on SLA adherence and meaningful, metrics-driven
+  reporting.
+* Managed vendor relationships, performance reporting, and escalations.
 
-    * Design, implement and maintain redundant, scalable, robust infrastructures to support n-tier interactive web applications on the cloud built on different programming languages that run on Linux, Windows 2008/2012
-    * MySQL, PostgreSQL and SQL Server 2008 systems administration
-    * Maintain the Local Network and VPNs between offices outside the country
-    * Document systems architectures
-    * Monitor 24/7 the functionality of the sites
+### Web Dev Inc
 
-### Agroamérica (2011 - 2012)
+**Senior Systems Administrator** · 2012 – 2014
+{: .job-meta}
 
-* Chief Technical Officer
+* Designed, implemented, and maintained redundant, scalable cloud infrastructure for n-tier web
+  applications built on multiple languages, running on Linux and Windows Server 2008/2012.
+* Administered **MySQL, PostgreSQL, and SQL Server 2008** database systems.
+* Maintained the corporate LAN and site-to-site VPNs connecting international offices.
+* Documented system architectures and provided 24/7 monitoring of production sites.
 
-    * Design and implementation of new infrastructure projects
-    * End user support manager
-    * Technical support manager
+### Agroamérica
 
+**Chief Technical Officer** · 2011 – 2012
+{: .job-meta}
 
-### ACS Guatemala (2009 - 2011)
+* Set technology direction and led the design and delivery of new infrastructure projects.
+* Managed the technical support and end-user support teams.
 
-* Sr. Systems Engineer
+### ACS Guatemala
 
-    * Linux administration and troubleshooting.
-    * Windows Servers administration and troubleshooting.
-    * Projects implementations and design.
+**Senior Systems Engineer** · 2009 – 2011
+{: .job-meta}
 
-### Prosisco / Executrain (2005 - 2009)
+* Administered and troubleshot Linux and Windows Server environments.
+* Designed and implemented infrastructure projects for enterprise clients.
 
-* Technology Consultant and Trainer
+### Prosisco / Executrain
 
-    * Design, plan, implement, migrate and troubleshoot Microsoft Windows Server, Active Directory, ISA Server, Exchange Server, IIS and SQL Server to many companies in Guatemala.
-    * Design, plan, implement, migrate and troubleshoot Linux systems.
-    * Trainer for MCSE: Messaging and Security track courses.
-    * Trainer for the A+ and Netowrk+ certifications.
-    * Trainer for the Linux+ certificatin.
-    * Java and PHP trainer.
+**Technology Consultant & Trainer** · 2005 – 2009
+{: .job-meta}
 
-### ITM (2001 - 2005)
+* Designed, deployed, migrated, and supported Microsoft Windows Server, Active Directory, ISA Server,
+  Exchange Server, IIS, and SQL Server environments for organizations across Guatemala.
+* Designed, deployed, migrated, and supported Linux systems.
+* Microsoft Certified Trainer (MCT) for the MCSE Messaging and Security tracks.
+* Delivered CompTIA A+, Network+, and Linux+ certification training, plus Java and PHP courses.
 
-* Technology Consultant, Trainer and Developer
+### ITM
 
-    * Linux, Windows, Solaris and Mac OS X systems consultant.
-    * Web developer (ASP.NET and PHP).
-    * Java, ASP.NET and Java trainer.
-    * Linux administration trainer.
+**Technology Consultant, Trainer & Developer** · 2001 – 2005
+{: .job-meta}
+
+* Consulted on Linux, Windows, Solaris, and Mac OS X systems.
+* Developed web applications in ASP.NET and PHP.
+* Delivered Java, ASP.NET, and Linux administration training.
+
+## AI-Assisted Engineering
+
+Hands-on practitioner of AI-assisted software delivery, treating coding agents as force multipliers
+inside a disciplined engineering process rather than a replacement for one.
+
+* **Spec-Driven Development (SDD):** Write the specification first (requirements, constraints,
+  acceptance criteria, and an implementation plan) and use it as the contract that drives agent
+  output, so generated code is traceable, testable, and reviewable against explicit intent.
+* **Organic-Driven Development:** For exploratory work, evolve the solution iteratively in short
+  feedback loops with the agent, letting structure emerge from working code, then consolidate what
+  was learned into specs, tests, and documentation.
+* **Agentic coding tools:** Daily use of Claude Code for infrastructure, automation, and application
+  work, including project-level context files (`CLAUDE.md`), custom skills and slash commands, hooks,
+  MCP server integrations, and subagents for parallel tasks.
+* **Context engineering:** Curate repository context, conventions, and guardrails so agents produce
+  output consistent with team standards on the first pass.
+* **Guardrails & governance:** Keep humans in the loop with branch-per-change workflows, pull request
+  review, CI validation, least-privilege tool permissions, and secret hygiene for all AI-generated
+  changes.
+* **Applied use cases:** Infrastructure as Code, CI/CD pipelines, dependency and security-vulnerability
+  remediation, troubleshooting, and technical documentation.
 
 ## Technologies
 
-* Linux
-    * Debian, Ubuntu, Redhat, CoreOS, CentOS
-* Windows Server
-* Amazon Web Services
-    * EC2, EC2 Container Service, Elastic Beanstalk, S3, CloudFront, RDS, ElastiCache, Redshift, VPC, Route53, CodeCommit, CloudWatch, CloudFormation, OpsWorks, EMR, SNS, SES, WorkSpaces, CLI
-* Apache Kafka
-* Apache Zookeeper
-* Druid
-* Vagrant
-* Docker
-* Ansible
-* Chef
-* Terraform
-* Programming Languages
-    * Python
-    * Java
-    * Perl
-    * PHP
-    * Tcl
-    * Scala
-    * C#
+* **Operating Systems:** Linux (CentOS, CoreOS, Debian, Red Hat, Ubuntu), Windows Server
+* **Cloud Platforms:** Amazon Web Services (AWS), Google Cloud Platform (GCP), Microsoft Azure
+* **AWS Services:** CloudFormation, CloudFront, CloudWatch, CodeCommit, EC2, ECS, Elastic Beanstalk,
+  ElastiCache, EMR, OpsWorks, RDS, Redshift, Route 53, S3, SES, SNS, VPC, WorkSpaces, AWS CLI
+* **Containers & Orchestration:** Docker, Kubernetes
+* **Infrastructure as Code:** AWS CloudFormation, Terraform
+* **Configuration Management:** Ansible, Chef, Puppet
+* **CI/CD:** GitHub Actions, CI/CD pipeline design and implementation
+* **Observability & Monitoring:** Amazon CloudWatch, Datadog, Elasticsearch & Kibana, New Relic
+* **Databases & Caching:** MySQL, PostgreSQL, Redis, SQL Server
+* **Data & Streaming:** Apache Hadoop (Ambari), Apache Kafka, Apache ZooKeeper
+* **Networking & Load Balancing:** F5 BIG-IP (iRules), HAProxy, LAN/VPN
+* **AI-Assisted Development:** Claude Code, Model Context Protocol (MCP), Spec-Driven Development
+* **Programming Languages:** C#, Go, Java, Perl, PHP, Python, Scala, Tcl
 
 ## Certifications
 
@@ -149,4 +208,3 @@ excerpt: "Work experience, certifications, trainings."
 * CompTIA Linux+
 * MCSA +Messaging
 * MCT
-

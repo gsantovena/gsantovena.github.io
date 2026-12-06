@@ -1,0 +1,238 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+search: false
+---
+
+@charset "utf-8";
+
+@import "minimal-mistakes/skins/{{ site.minimal_mistakes_skin | default: 'default' }}";
+@import "minimal-mistakes";
+
+/* ==========================================================================
+   Typography: tone down the theme's 18px/20px responsive base font size
+   ========================================================================== */
+
+html {
+  font-size: 15px;
+
+  @include breakpoint($medium) {
+    font-size: 16px;
+  }
+
+  @include breakpoint($large) {
+    font-size: 16px;
+  }
+
+  @include breakpoint($x-large) {
+    font-size: 17px;
+  }
+}
+
+.page__content {
+  line-height: 1.6;
+
+  h2 {
+    font-size: 1.35em;
+    margin-top: 2em;
+  }
+
+  h3 {
+    font-size: 1.1em;
+    margin-top: 1.75em;
+    margin-bottom: 0.15em;
+  }
+
+  li {
+    margin-bottom: 0.35em;
+  }
+
+  ul ul {
+    margin-top: 0.35em;
+  }
+}
+
+/* ==========================================================================
+   Resume
+   ========================================================================== */
+
+/* Role and dates line under each company heading */
+.job-meta {
+  margin-top: 0;
+  margin-bottom: 0.6em;
+  font-size: 0.9em;
+  color: $muted-text-color;
+
+  strong {
+    color: $text-color;
+  }
+}
+
+/* Notice boxes: the theme shrinks their text to 0.75em, too small for body copy */
+.page__content .notice {
+  font-size: 0.95em !important;
+  line-height: 1.6;
+}
+
+/* ==========================================================================
+   Resume: screen actions and print / PDF layout
+   ========================================================================== */
+
+.resume-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5em;
+  margin-bottom: 1.5em;
+
+  .btn {
+    margin: 0;
+  }
+}
+
+/* Contact header shown only when printing or generating the PDF */
+.resume-print-header {
+  display: none;
+}
+
+@media print {
+  @page {
+    size: Letter;
+    margin: 0.5in 0.6in;
+  }
+
+  html {
+    font-size: 9.5pt !important;
+  }
+
+  html,
+  body,
+  .initial-content,
+  #main,
+  .page,
+  .page__inner-wrap {
+    background: #fff !important;
+    color: #000 !important;
+    box-shadow: none !important;
+    border: 0 !important;
+  }
+
+  /* Hide everything that isn't the resume itself */
+  .masthead,
+  .sidebar,
+  .sidebar__right,
+  .page__footer,
+  .page__meta,
+  .page__title,
+  .page__share,
+  .page__related,
+  .page__taxonomy,
+  .page__comments,
+  .pagination,
+  .search-content,
+  .resume-actions,
+  .toc,
+  #footer {
+    display: none !important;
+  }
+
+  #main,
+  .page,
+  .page__inner-wrap,
+  .page__content {
+    width: 100% !important;
+    max-width: none !important;
+    margin: 0 !important;
+    padding: 0 !important;
+    float: none !important;
+  }
+
+  .page__content {
+    line-height: 1.4;
+    color: #000;
+
+    h2 {
+      font-size: 1.2em;
+      margin: 1.1em 0 0.4em;
+      padding-bottom: 0.2em;
+      border-bottom: 1px solid #999;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    h3 {
+      font-size: 1.05em;
+      margin: 0.9em 0 0;
+      page-break-after: avoid;
+      break-after: avoid;
+    }
+
+    p,
+    li {
+      font-size: 1em;
+      orphans: 3;
+      widows: 3;
+    }
+
+    ul {
+      margin-top: 0.15em !important;
+      margin-bottom: 0.4em;
+    }
+
+    li {
+      margin-bottom: 0.1em;
+      page-break-inside: avoid;
+      break-inside: avoid;
+    }
+
+    a {
+      color: #000;
+      text-decoration: none;
+    }
+
+    /* Certifications: compact multi-column list */
+    #certifications ~ ul {
+      columns: 3;
+      column-gap: 1.5em;
+
+      li {
+        break-inside: avoid;
+      }
+    }
+  }
+
+  /* The theme prints each link's URL after it; not wanted on a resume */
+  a[href]::after,
+  a[href^="http"]::after {
+    content: none !important;
+  }
+
+  .job-meta {
+    margin-bottom: 0.15em !important;
+    color: #333;
+    page-break-after: avoid;
+    break-after: avoid;
+  }
+
+  .resume-print-header {
+    display: block;
+    margin-bottom: 0.5em;
+    text-align: center;
+
+    h1 {
+      margin: 0;
+      font-size: 2em;
+    }
+
+    p {
+      margin: 0.1em 0;
+    }
+
+    &__title {
+      font-size: 1.15em !important;
+      color: #333;
+    }
+
+    &__contact {
+      font-size: 0.95em !important;
+    }
+  }
+}
